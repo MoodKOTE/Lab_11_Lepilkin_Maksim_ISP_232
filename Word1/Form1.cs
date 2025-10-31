@@ -39,7 +39,6 @@ namespace Word1
         {
             if (e.KeyCode == Keys.Enter)
             {
-                // InputTextBox - это TextBox для ввода
                 if (InputTextBox.Text == currentWord)
                     correct++;
                 else
@@ -49,7 +48,6 @@ namespace Word1
                 NewWord();
                 InputTextBox.Clear();
 
-                // Предотвращаем звуковой сигнал при нажатии Enter
                 e.SuppressKeyPress = true;
             }
         }
